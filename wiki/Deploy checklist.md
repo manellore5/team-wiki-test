@@ -5,7 +5,6 @@ status: learning
 ---
 
 Created: 2026-12-10
-
 ## What it is
 
 ## Key ideas
