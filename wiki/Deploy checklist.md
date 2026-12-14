@@ -14,7 +14,7 @@ Created: 2026-12-10
 
 ## Gotchas
 > [!warning] Never deploy on Friday
-> Sample rule for testing.
+> Sample rule for testing123
 
 ## Related
 - [[index|Home]]
